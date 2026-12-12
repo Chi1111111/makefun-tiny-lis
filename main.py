@@ -6,7 +6,7 @@ def f(d):
   n=a[i];i+=1;t=[]
   for x in a[i:i+n]:j=bisect_left(t,x);t[j:j+1]=[x]
   i+=n;o+=[str(len(t))]
- return'\n'.join(o)
+ return"\n".join(o)
 if os.path.isdir('/input'):
  os.makedirs('/output',exist_ok=1)
  for p in os.listdir('/input'):
